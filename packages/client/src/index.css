@@ -1,0 +1,366 @@
+@import "tailwindcss";
+
+/*
+-------------------- Global Styles ----------------------
+Primary color:
+- #B19CBB [Tint]
+- #3B0855 [Normal]
+- #180322 [Shade]
+Secondary color: 
+- #C292B3 [Tint]
+- #852467 [Normal]
+- #431234 [Shade]
+Tertiary color:
+- #F791BE [Tint]
+- #EE227D [Normal]
+- #77113F [Shade]
+Node colors (Retro Futurism Theme):
+- #FD8083 (Coral)
+- #498099 (Slate Blue)
+- #30C087 (Teal)
+- #00D9FF (Electric Cyan)
+- #FFFF00 (Neon Yellow)
+- #9D00FF (Vivid Purple)
+- #FF006E (Hot Magenta)
+- #FF6B35 (Electric Orange)
+
+Edge colors (Retro Futurism Theme):
+- #00F0FF (Bright Cyan)
+- #39FF14 (Neon Green)
+- #FF10F0 (Electric Magenta)
+
+Padding and margins:
+Border radius:
+
+Font sizes:
+Font weights: 400, 700
+Font families: Space Mono, Arial, sans-serif
+
+*/
+
+/* -------------------- Background Color Classes -------------------- */
+
+* {
+  font-family: "Space Mono", Arial, sans-serif;
+  user-select: none;
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+}
+
+/*Font Sizes */
+
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Primary Colors */
+.bg-primary {
+  @apply bg-[#3B0855];
+}
+
+.bg-primary-tint {
+  @apply bg-[#B19CBB];
+}
+
+.bg-primary-shade {
+  @apply bg-[#180322];
+}
+
+.bg-primary-dark {
+  @apply bg-[#0c0211];
+}
+
+/* Secondary Colors */
+.bg-secondary {
+  @apply bg-[#852467];
+}
+
+.bg-secondary-tint {
+  @apply bg-[#C292B3];
+}
+
+.bg-secondary-shade {
+  @apply bg-[#431234];
+}
+
+/* Tertiary Colors */
+.bg-tertiary {
+  @apply bg-[#EE227D];
+}
+
+.bg-tertiary-tint {
+  @apply bg-[#F791BE];
+}
+
+.bg-tertiary-shade {
+  @apply bg-[#77113F];
+}
+
+/* -------------------- Border Color Classes -------------------- */
+
+/* Primary Colors */
+.border-primary {
+  @apply border-[#3B0855];
+}
+
+.border-primary-tint {
+  @apply border-[#B19CBB];
+}
+
+.border-primary-shade {
+  @apply border-[#180322];
+}
+
+.border-primary-dark {
+  @apply border-[#0c0211];
+}
+
+/* Secondary Colors */
+.border-secondary {
+  @apply border-[#852467];
+}
+
+.border-secondary-tint {
+  @apply border-[#C292B3];
+}
+
+.border-secondary-shade {
+  @apply border-[#431234];
+}
+
+/* Tertiary Colors */
+.border-tertiary {
+  @apply border-[#EE227D];
+}
+
+.border-tertiary-tint {
+  @apply border-[#F791BE];
+}
+
+.border-tertiary-shade {
+  @apply border-[#77113F];
+}
+
+/* Node Colors */
+.border-node-coral {
+  @apply border-[#FD8083];
+}
+
+.border-node-slate {
+  @apply border-[#498099];
+}
+
+.border-node-teal {
+  @apply border-[#30C087];
+}
+
+.border-node-cyan {
+  @apply border-[#00D9FF];
+}
+
+.border-node-yellow {
+  @apply border-[#FFFF00];
+}
+
+.border-node-purple {
+  @apply border-[#9D00FF];
+}
+
+.border-node-magenta {
+  @apply border-[#FF006E];
+}
+
+.border-node-orange {
+  @apply border-[#FF6B35];
+}
+
+/* Edge Colors */
+.border-edge-cyan {
+  @apply border-[#00F0FF];
+}
+
+.border-edge-green {
+  @apply border-[#39FF14];
+}
+
+.border-edge-magenta {
+  @apply border-[#FF10F0];
+}
+
+/* -------------------- Font Color Classes -------------------- */
+
+/* Primary Colors */
+.text-primary {
+  @apply text-[#3B0855];
+}
+
+.text-primary-tint {
+  @apply text-[#B19CBB];
+}
+
+.text-primary-shade {
+  @apply text-[#180322];
+}
+
+.text-primary-dark {
+  @apply text-[#0c0211];
+}
+
+/* Secondary Colors */
+.text-secondary {
+  @apply text-[#852467];
+}
+
+.text-secondary-tint {
+  @apply text-[#C292B3];
+}
+
+.text-secondary-shade {
+  @apply text-[#431234];
+}
+
+/* Tertiary Colors */
+.text-tertiary {
+  @apply text-[#EE227D];
+}
+
+.text-tertiary-tint {
+  @apply text-[#F791BE];
+}
+
+.text-tertiary-shade {
+  @apply text-[#77113F];
+}
+
+/* -------------------- Custom Classes -------------------- */
+
+@keyframes spin-dashed {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.node-container {
+  position: relative;
+}
+
+.node-container::before {
+  animation: spin-dashed 5s linear infinite;
+  animation-play-state: paused;
+}
+
+.node-container:hover::before {
+  animation-play-state: running;
+}
+
+.neon-left-border-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.neon-left-border-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px; /* Thickness of the neon border */
+  height: 100%;
+  background: #852467;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.neon-left-border-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px; /* Thickness of the neon border */
+  height: 100%;
+  background: #852467;
+  filter: blur(20px); /* Adjust the blur for the glow effect */
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+/* Node dashed border with dynamic color */
+div[style*="--border-color"]::before {
+  border-color: var(--border-color) !important;
+}
+
+div[style*="--border-color"] {
+  filter: drop-shadow(0 0 10px var(--border-color)) !important;
+}
+
+.draggable {
+  cursor: grab;
+}
+
+.rubbish-bin {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s ease;
+  pointer-events: none;
+}
+
+.rubbish-bin.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.node-ref-point {
+  opacity: 0;
+  visibility: hidden;
+  display: none !important;
+}
+
+.clone-ref-point {
+  opacity: 0;
+  visibility: hidden;
+  display: block !important;
+  position: absolute;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s ease;
+  pointer-events: none;
+}
+
+.clone-ref-point.visible {
+  opacity: 1;
+  z-index: 1001;
+  visibility: visible;
+  pointer-events: auto;
+}
